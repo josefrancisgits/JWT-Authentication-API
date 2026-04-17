@@ -1,0 +1,14 @@
+{
+    "name": "student/jwt-auth-api",
+    "description": "JWT Authentication REST API - IPT1 Activity 2",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "firebase/php-jwt": "^6.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
